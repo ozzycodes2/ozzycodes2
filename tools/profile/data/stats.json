@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "year": 2026,
   "created_at": "2016-08-28T00:35:26Z",
   "followers": 6,
@@ -19,7 +19,7 @@
   "contributions_trailing": 3119,
   "private_year": 2719,
   "private_all": 2896,
-  "streak_current": 1,
+  "streak_current": 0,
   "streak_longest": 6,
   "languages": {
     "HTML": 4291139,
